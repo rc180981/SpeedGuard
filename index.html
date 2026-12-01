@@ -1783,6 +1783,9 @@ body.dark-mode .btn-login-header:hover{background:rgba(255,255,255,0.24);color:#
 .user-menu-btn.petugas{
   border-color:rgba(255,255,255,0.42);background:rgba(255,255,255,0.2);
 }
+.user-menu-btn.viewer{
+  border-color:rgba(125,211,252,0.55);background:rgba(14,165,233,0.22);
+}
 .user-menu-emoji{
   width:20px;height:20px;border-radius:6px;background:rgba(255,255,255,0.22);
   display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;
@@ -1829,6 +1832,10 @@ body.dark-mode .btn-login-header:hover{background:rgba(255,255,255,0.24);color:#
   background:linear-gradient(135deg, #F0FDFA 0%, #E6FFFA 100%);
   border-bottom:1px solid rgba(14, 124, 134, 0.14);
 }
+.ud-profile-header.viewer{
+  background:linear-gradient(135deg, #F0F9FF 0%, #E0F2FE 100%);
+  border-bottom:1px solid rgba(2, 132, 199, 0.16);
+}
 .ud-avatar{
   width:46px;height:46px;border-radius:14px;
   display:flex;align-items:center;justify-content:center;
@@ -1842,6 +1849,10 @@ body.dark-mode .btn-login-header:hover{background:rgba(255,255,255,0.24);color:#
   background:linear-gradient(135deg,#0F2744,#1E3A8A);
   color:#fff;box-shadow:0 4px 12px rgba(15,39,68,0.3);
 }
+.ud-avatar.viewer{
+  background:linear-gradient(135deg,#0284C7,#0369A1);
+  color:#fff;box-shadow:0 4px 12px rgba(2,132,199,0.28);
+}
 .ud-user-info{flex:1;min-width:0}
 .ud-user-name{
   font-size:14px;font-weight:900;color:var(--text);
@@ -1849,6 +1860,7 @@ body.dark-mode .btn-login-header:hover{background:rgba(255,255,255,0.24);color:#
 }
 .ud-profile-header.admin .ud-user-name{color:#78350F}
 .ud-profile-header.petugas .ud-user-name{color:#1E40AF}
+.ud-profile-header.viewer .ud-user-name{color:#0C4A6E}
 .ud-user-meta{display:flex;align-items:center;gap:6px;margin-top:5px;flex-wrap:wrap}
 .ud-role-pill{
   font-size:9.5px;font-weight:800;padding:2px 8px;border-radius:10px;color:#fff;
@@ -1856,9 +1868,11 @@ body.dark-mode .btn-login-header:hover{background:rgba(255,255,255,0.24);color:#
 }
 .ud-role-pill.admin{background:#D97706}
 .ud-role-pill.petugas{background:#0F2744}
+.ud-role-pill.viewer{background:#0284C7}
 .ud-username{font-size:11px;color:var(--text2);font-weight:700}
 .ud-profile-header.admin .ud-username{color:#92400E}
 .ud-profile-header.petugas .ud-username{color:#1E40AF}
+.ud-profile-header.viewer .ud-username{color:#0369A1}
 
 .ud-menu-list{padding:8px}
 .ud-divider{height:1px;background:#F1F5F9;margin:5px 0}
@@ -1904,10 +1918,13 @@ body.dark-mode .btn-login-header:hover{background:rgba(255,255,255,0.24);color:#
 body.dark-mode .user-dropdown-menu{background:#151E2E;border-color:#223049;box-shadow:0 20px 48px rgba(0,0,0,0.6)}
 body.dark-mode .ud-profile-header.admin{background:linear-gradient(135deg,#362104 0%,#1E160A 100%);border-bottom-color:#593A11}
 body.dark-mode .ud-profile-header.petugas{background:linear-gradient(135deg,#042F2E 0%,#0F172A 100%);border-bottom-color:#134E4A}
+body.dark-mode .ud-profile-header.viewer{background:linear-gradient(135deg,#082F49 0%,#0F172A 100%);border-bottom-color:#0369A1}
 body.dark-mode .ud-profile-header.admin .ud-user-name{color:#FDE68A}
 body.dark-mode .ud-profile-header.petugas .ud-user-name{color:#A7F3D0}
+body.dark-mode .ud-profile-header.viewer .ud-user-name{color:#BAE6FD}
 body.dark-mode .ud-profile-header.admin .ud-username{color:#F59E0B}
 body.dark-mode .ud-profile-header.petugas .ud-username{color:#5EEAD4}
+body.dark-mode .ud-profile-header.viewer .ud-username{color:#38BDF8}
 body.dark-mode .ud-divider{background:#223049}
 body.dark-mode .ud-item{color:#F8FAFC}
 body.dark-mode .ud-item:hover{background:#1E293B}
@@ -1974,6 +1991,7 @@ body.dark-mode .ud-item.danger .ud-item-title{color:#FB7185}
 }
 .user-avatar.admin{background:linear-gradient(135deg,#FEF3C7,#FDE68A);color:#B45309;box-shadow:0 2px 6px rgba(217,119,6,0.15)}
 .user-avatar.petugas{background:linear-gradient(135deg,#DBEAFE,#BFDBFE);color:#1E40AF;box-shadow:0 2px 6px rgba(15,39,68,0.15)}
+.user-avatar.viewer{background:linear-gradient(135deg,#E0F2FE,#BAE6FD);color:#0369A1;box-shadow:0 2px 6px rgba(2,132,199,0.15)}
 .user-meta-info{flex:1;min-width:0}
 .user-full-name{font-size:13px;font-weight:800;color:var(--text);word-break:break-word;overflow-wrap:break-word;line-height:1.25}
 .user-badge-self{font-size:10px;color:var(--primary-light);font-weight:800;margin-left:4px}
@@ -1984,6 +2002,7 @@ body.dark-mode .ud-item.danger .ud-item-title{color:#FB7185}
 }
 .badge-role-pill.admin{background:#FEF3C7;color:#B45309;border:1px solid #FDE68A}
 .badge-role-pill.petugas{background:#EFF6FF;color:#1E40AF;border:1px solid #BFDBFE}
+.badge-role-pill.viewer{background:#E0F2FE;color:#0369A1;border:1px solid #BAE6FD}
 .user-actions{display:flex;gap:6px;flex-shrink:0}
 .btn-user-act{
   border:1px solid var(--border);background:var(--bg);color:var(--text);
@@ -2000,8 +2019,18 @@ body.dark-mode .demo-btn{background:#151E2E;border-color:#223049;color:#CBD5E1}
 body.dark-mode .user-item-card{background:#151E2E;border-color:#223049}
 body.dark-mode .user-avatar.admin{background:#451A03;color:#FDE68A}
 body.dark-mode .user-avatar.petugas{background:#134E4A;color:#5EEAD4}
+body.dark-mode .user-avatar.viewer{background:#082F49;color:#7DD3FC}
 body.dark-mode .badge-role-pill.admin{background:#451A03;color:#FDE68A;border-color:#78350F}
 body.dark-mode .badge-role-pill.petugas{background:#134E4A;color:#5EEAD4;border-color:#115E59}
+body.dark-mode .badge-role-pill.viewer{background:#082F49;color:#7DD3FC;border-color:#0369A1}
+.viewer-readonly-banner{
+  display:none;align-items:center;gap:8px;
+  background:#F0F9FF;color:#0369A1;border:1px solid #BAE6FD;
+  border-radius:12px;padding:9px 12px;margin-bottom:11px;
+  font-size:11.5px;font-weight:700;line-height:1.35;
+}
+.viewer-readonly-banner.show{display:flex}
+body.dark-mode .viewer-readonly-banner{background:#082F49;color:#BAE6FD;border-color:#0369A1}
 body.dark-mode .btn-user-act{background:#0F172A;border-color:#223049;color:#CBD5E1}
 body.dark-mode .btn-user-act:hover{background:#1E293B;border-color:var(--primary)}
 
@@ -2368,6 +2397,10 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
 
   <!-- ===== DATA LIST ===== -->
   <div class="screen" id="screen-data">
+    <div class="viewer-readonly-banner" id="viewerDataBanner">
+      <span>👁️</span>
+      <span><strong>Mode User View (Hanya Lihat)</strong> — Seluruh data, rincian, foto bukti & surat dapat dilihat tanpa dapat diubah.</span>
+    </div>
     <div class="filter-bar">
       <div class="search-box">
         <input type="text" id="searchInput" placeholder="Cari nama, plat, bagian, area…" oninput="renderList()"/>
@@ -2522,7 +2555,7 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
           </div>
 
           <div class="photo-preview-box" id="photoPreviewWrap">
-            <img id="photoPreviewImg" class="photo-preview-img" alt="Pratinjau Foto Bukti"/>
+            <img id="photoPreviewImg" class="photo-preview-img" alt="Pratinjau Foto Bukti" onclick="if(currentPhotoData){const m=document.getElementById('photoModal'),im=document.getElementById('photoModalImg'),t=document.getElementById('photoModalTitle'),mt=document.getElementById('photoModalMeta');if(m&&im){im.src=currentPhotoData;if(t)t.textContent='Foto Bukti Pelanggaran';if(mt)mt.textContent='';m.classList.add('show');}}" style="cursor:pointer" title="Klik untuk perbesar foto"/>
             <div class="photo-preview-overlay">
               <span class="photo-preview-status">✅ Foto Terlampir</span>
               <div style="display:flex;gap:6px">
@@ -2554,10 +2587,10 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
 
       <!-- Action Buttons -->
       <div class="form-actions">
-        <button type="button" class="btn-primary" onclick="saveViolation(event)">
+        <button type="button" id="formSaveBtn" class="btn-primary" onclick="saveViolation(event)">
           <span>💾</span> <span>SIMPAN DATA PELANGGARAN</span>
         </button>
-        <button type="button" class="btn-secondary" onclick="cancelForm()">
+        <button type="button" id="formCancelBtn" class="btn-secondary" onclick="cancelForm()">
           <span>✖</span> <span>Batal & Kembali</span>
         </button>
       </div>
@@ -2642,6 +2675,10 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
 
   <!-- ===== EXPORT ===== -->
   <div class="screen" id="screen-export">
+    <div class="viewer-readonly-banner" id="viewerExportBanner">
+      <span>👁️</span>
+      <span><strong>Mode User View (Hanya Lihat)</strong> — Anda dapat mengunduh laporan/backup; fitur ubah & hapus data dinonaktifkan.</span>
+    </div>
     <div class="export-section">
       <div class="export-section-title">📤 Export Data</div>
       <button class="export-btn btn-excel" onclick="exportExcel()">
@@ -2672,14 +2709,14 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
         <span class="ebicon">💾</span>
         <span class="eblabel">Download Backup (.json)<small>Simpan salinan data ke perangkat</small></span>
       </button>
-      <button class="export-btn" style="background:linear-gradient(135deg,#00695C,#00897B);color:#fff" onclick="triggerRestore()">
+      <button class="export-btn" id="exportRestoreBtn" style="background:linear-gradient(135deg,#00695C,#00897B);color:#fff" onclick="triggerRestore()">
         <span class="ebicon">📂</span>
         <span class="eblabel">Restore dari Backup<small>Pulihkan data dari file .json</small></span>
       </button>
       <input type="file" id="restoreInput" accept=".json" style="display:none" onchange="restoreData(event)"/>
     </div>
 
-    <div class="export-section">
+    <div class="export-section" id="exportDangerSection">
       <div class="export-section-title">⚠️ Danger Zone</div>
       <button class="export-btn btn-danger-outline" onclick="confirmClearAll()">
         <span class="ebicon">🗑️</span>
@@ -2760,7 +2797,7 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
 
 
 <!-- Confirm Modal -->
-<div class="modal-overlay" id="confirmModal">
+<div class="modal-overlay" id="confirmModal" style="z-index:700">
   <div class="modal-box">
     <div class="modal-icon" id="modalIcon">🗑️</div>
     <div class="modal-title" id="modalTitle"></div>
@@ -2929,12 +2966,12 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
     <div class="modal-icon">🔒</div>
     <div class="modal-title" style="color:var(--primary-dark)">Akses Dibatasi</div>
     <div class="modal-msg" id="authPromptMsg">
-      Modul ini hanya dapat diakses oleh <strong>Petugas Patroli</strong> atau <strong>Administrator K3</strong>.<br><br>
+      Modul ini memerlukan hak akses akun <strong>View</strong>, <strong>Petugas</strong>, atau <strong>Administrator K3</strong>.<br><br>
       Pengunjung tanpa login hanya memiliki akses baca di <strong>Dashboard</strong>.
     </div>
     <div class="modal-actions" style="flex-direction:column;gap:8px">
       <button class="btn-primary" style="width:100%;padding:12px;font-weight:800" onclick="closeModal('authPromptModal');openLoginModal()">
-        🔐 Login Petugas / Admin Sekarang
+        🔐 Login Akun Sekarang
       </button>
       <button class="btn-cancel-modal" style="width:100%;padding:10px" onclick="closeModal('authPromptModal')">
         Tetap di Dashboard (Mode Publik)
@@ -2949,10 +2986,10 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
     <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1.5px solid var(--border);padding-bottom:12px;margin-bottom:12px">
       <div>
         <div style="font-size:16px;font-weight:900;color:var(--text);display:flex;align-items:center;gap:6px">
-          <span>👥</span> Manajemen Akun Petugas
+          <span>👥</span> Manajemen Akun Pengguna
         </div>
         <div style="font-size:11.5px;color:var(--text2);margin-top:2px">
-          Tambah, ubah nama/sandi, dan hapus akun pengguna
+          Tambah, ubah role/sandi, dan hapus akun pengguna
         </div>
       </div>
       <button onclick="closeModal('userManageModal')" style="border:none;background:none;font-size:18px;cursor:pointer;color:var(--text2);padding:2px 6px">✕</button>
@@ -2961,7 +2998,7 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
       <div style="font-size:11.5px;font-weight:800;color:var(--text2)">DAFTAR PENGGUNA TERDAFTAR:</div>
       <button class="btn-primary" style="margin-top:0;padding:6px 12px;font-size:11px;font-weight:800;border-radius:14px" onclick="openUserFormModal('add')">
-        ➕ Tambah Petugas
+        ➕ Tambah Akun
       </button>
     </div>
 
@@ -2973,11 +3010,11 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
   </div>
 </div>
 
-<!-- User Form Modal (Add / Edit Officer) -->
+<!-- User Form Modal (Add / Edit User) -->
 <div class="modal-overlay" id="userFormModal" onclick="closeAuthModalOnOverlay(event, 'userFormModal')">
   <div class="modal-box" style="max-width:400px;padding:22px">
     <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1.5px solid var(--border);padding-bottom:10px;margin-bottom:14px">
-      <div id="ufmTitle" style="font-size:15px;font-weight:900;color:var(--text)">➕ Tambah Akun Petugas</div>
+      <div id="ufmTitle" style="font-size:15px;font-weight:900;color:var(--text)">➕ Tambah Akun Pengguna</div>
       <button onclick="closeModal('userFormModal')" style="border:none;background:none;font-size:18px;cursor:pointer;color:var(--text2);padding:2px 6px">✕</button>
     </div>
 
@@ -3014,6 +3051,7 @@ body.dark-mode .fb-status-banner.local { background: #26180B; border-color: #4D3
         <div class="auth-input-wrap">
           <span class="auth-icon">🎖️</span>
           <select id="ufmRole" class="auth-input" style="padding-left:36px;cursor:pointer">
+            <option value="viewer">👁️ View (Hanya Lihat Lengkap Tanpa Ubah Data)</option>
             <option value="petugas">👮 Petugas (Akses Semua Modul Operasional)</option>
             <option value="admin">👑 Administrator (Akses Penuh + Kelola Akun)</option>
           </select>
@@ -3757,7 +3795,8 @@ const SESSION_STORAGE_KEY = 'speedguard_session_v1';
 
 const DEFAULT_USERS = [
   { id: 1, username: 'admin', password: 'admin123', _hashed: false, name: 'Administrator K3', role: 'admin', createdAt: '2026-09-01' },
-  { id: 2, username: 'petugas', password: 'petugas123', _hashed: false, name: 'Petugas Patroli', role: 'petugas', createdAt: '2026-09-01' }
+  { id: 2, username: 'petugas', password: 'petugas123', _hashed: false, name: 'Petugas Patroli', role: 'petugas', createdAt: '2026-09-01' },
+  { id: 3, username: 'view', password: 'view123', _hashed: false, name: 'User View', role: 'viewer', createdAt: '2026-12-01' }
 ];
 
 function getUsers(){
@@ -3804,6 +3843,25 @@ async function migrateAndHashPasswords(){
       changed = true;
     }
   }
+  // Seed akun default User View satu kali untuk instalasi existing
+  if(!localStorage.getItem('speedguard_viewer_seeded_v1')){
+    const hasViewAccount = users.some(u => u.username.toLowerCase() === 'view' || u.role === 'viewer' || u.role === 'view');
+    if(!hasViewAccount){
+      const nextUid = users.length ? Math.max(...users.map(u => Number(u.id) || 0)) + 1 : 3;
+      const viewPwd = await hashPassword('view123');
+      users.push({
+        id: nextUid,
+        username: 'view',
+        password: viewPwd,
+        _hashed: true,
+        name: 'User View',
+        role: 'viewer',
+        createdAt: todayISO()
+      });
+      changed = true;
+    }
+    try { localStorage.setItem('speedguard_viewer_seeded_v1', '1'); } catch(e){}
+  }
   if(changed) saveUsers(users);
 }
 
@@ -3822,14 +3880,42 @@ function saveSession(session){
   } catch(e){}
 }
 
+function getRoleMeta(role){
+  if(role === 'admin'){
+    return { key:'admin', label:'Administrator', shortLabel:'Admin', badgeText:'👑 ADMIN', fullBadgeText:'👑 Administrator', emoji:'👑' };
+  }
+  if(role === 'viewer' || role === 'view'){
+    return { key:'viewer', label:'View', shortLabel:'View', badgeText:'👁️ VIEW', fullBadgeText:'👁️ View (Hanya Lihat)', emoji:'👁️' };
+  }
+  return { key:'petugas', label:'Petugas', shortLabel:'Petugas', badgeText:'👮 PETUGAS', fullBadgeText:'👮 Petugas', emoji:'👮' };
+}
+
 function getCurrentRole(){
   const s = getCurrentSession();
-  if(!s || !s.role) return 'view';
-  return s.role; // 'admin' or 'petugas'
+  if(!s || !s.role) return 'guest';
+  return s.role; // 'admin', 'petugas', or 'viewer'
 }
 
 function getCurrentUser(){
   return getCurrentSession();
+}
+
+function isGuestRole(){
+  return !getCurrentUser();
+}
+
+function isAdminRole(){
+  return Boolean(getCurrentUser()) && getCurrentRole() === 'admin';
+}
+
+function isViewerRole(){
+  const r = getCurrentRole();
+  return Boolean(getCurrentUser()) && (r === 'viewer' || r === 'view');
+}
+
+function canEditData(){
+  const r = getCurrentRole();
+  return Boolean(getCurrentUser()) && (r === 'admin' || r === 'petugas');
 }
 
 async function loginUser(username, password){
@@ -3873,28 +3959,30 @@ function logoutUser(){
 function updateAuthUI(){
   const role = getCurrentRole();
   const user = getCurrentUser();
+  const isGuest = isGuestRole();
+  const isViewer = isViewerRole();
+  const canEdit = canEditData();
   const badgeArea = document.getElementById('userBadgeArea');
   const themeBtn = document.getElementById('themeBtn');
   const fab = document.querySelector('.fab');
 
-  // 1. Header Actions / Profile: Setelah login, tombol petugas, admin, keluar, dan night/light disatukan dalam 1 icon
+  // 1. Header Actions / Profile: Setelah login, tombol akun dan pengaturan disatukan dalam 1 menu
   if(badgeArea){
-    if(role === 'view'){
+    if(isGuest){
       if(themeBtn) themeBtn.style.display = 'flex';
       badgeArea.innerHTML = `
-        <button class="btn-login-header" onclick="openLoginModal()" title="Login Petugas / Admin">
+        <button class="btn-login-header" onclick="openLoginModal()" title="Login Akun SpeedGuard">
           <span class="btn-login-icon">🔐</span> <span class="btn-login-text">Login</span>
         </button>
       `;
       closeUserDropdown();
     } else {
       if(themeBtn) themeBtn.style.display = 'none';
-      const isAdm = role === 'admin';
-      const roleEmoji = isAdm ? '👑' : '👮';
-      const displayName = isAdm ? 'Admin' : esc(user.name.split(' ')[0]);
+      const meta = getRoleMeta(role);
+      const displayName = meta.key === 'admin' ? 'Admin' : esc((user.name || meta.shortLabel).split(' ')[0]);
       badgeArea.innerHTML = `
-        <button class="user-menu-btn ${isAdm ? 'admin' : 'petugas'}" onclick="toggleUserDropdown(event)" title="Menu Akun & Pengaturan (${esc(user.name)})" id="userMenuBtn" aria-haspopup="true">
-          <span class="user-menu-emoji">${roleEmoji}</span>
+        <button class="user-menu-btn ${meta.key}" onclick="toggleUserDropdown(event)" title="Menu Akun & Pengaturan (${esc(user.name)})" id="userMenuBtn" aria-haspopup="true">
+          <span class="user-menu-emoji">${meta.emoji}</span>
           <span class="user-menu-name">${displayName}</span>
           <span class="user-menu-caret">▾</span>
         </button>
@@ -3903,23 +3991,37 @@ function updateAuthUI(){
     }
   }
 
-  // 2. FAB visibility
+  // 2. FAB visibility (Hanya untuk Petugas & Admin)
   if(fab){
-    if(role === 'view' || currentScreen === 'stats' || currentScreen === 'form' || currentScreen === 'export'){
+    if(!canEdit || currentScreen === 'stats' || currentScreen === 'form' || currentScreen === 'export'){
       fab.style.display = 'none';
     } else {
       fab.style.display = 'flex';
     }
   }
 
-  // 3. Navigation visibility: Pada role view, menu Data, Statistik, dan Export di-hide; selain role view di-unhide
+  // 3. Navigation visibility: Pengunjung publik hanya melihat Dashboard; akun login (View, Petugas, Admin) melihat semua menu
   const navDataBtn = document.getElementById('nav-data');
   const navStatsBtn = document.getElementById('nav-stats');
   const navExportBtn = document.getElementById('nav-export');
-  const isView = (role === 'view');
-  if(navDataBtn) navDataBtn.style.display = isView ? 'none' : 'flex';
-  if(navStatsBtn) navStatsBtn.style.display = isView ? 'none' : 'flex';
-  if(navExportBtn) navExportBtn.style.display = isView ? 'none' : 'flex';
+  if(navDataBtn) navDataBtn.style.display = isGuest ? 'none' : 'flex';
+  if(navStatsBtn) navStatsBtn.style.display = isGuest ? 'none' : 'flex';
+  if(navExportBtn) navExportBtn.style.display = isGuest ? 'none' : 'flex';
+
+  // 4. Viewer Read-Only Banners & Mutating Export Controls
+  const viewerDataBanner = document.getElementById('viewerDataBanner');
+  const viewerExportBanner = document.getElementById('viewerExportBanner');
+  if(viewerDataBanner) viewerDataBanner.classList.toggle('show', isViewer);
+  if(viewerExportBanner) viewerExportBanner.classList.toggle('show', isViewer);
+
+  const exportRestoreBtn = document.getElementById('exportRestoreBtn');
+  const exportDangerSection = document.getElementById('exportDangerSection');
+  if(exportRestoreBtn) exportRestoreBtn.style.display = canEdit ? 'flex' : 'none';
+  if(exportDangerSection) exportDangerSection.style.display = canEdit ? 'block' : 'none';
+
+  // 5. Refresh active screen card controls when auth state changes
+  if(typeof renderList === 'function' && currentScreen === 'data') renderList();
+  if(typeof renderRecentList === 'function' && currentScreen === 'dashboard') renderRecentList();
 }
 
 function renderUserDropdownContent(){
@@ -3927,20 +4029,21 @@ function renderUserDropdownContent(){
   if(!dropdown) return;
   const role = getCurrentRole();
   const user = getCurrentUser();
-  if(!user || role === 'view'){
+  if(!user || isGuestRole()){
     dropdown.innerHTML = '';
     return;
   }
-  const isAdm = role === 'admin';
+  const isAdm = isAdminRole();
+  const meta = getRoleMeta(role);
   const isDark = document.body.classList.contains('dark-mode');
 
   dropdown.innerHTML = `
-    <div class="ud-profile-header ${isAdm ? 'admin' : 'petugas'}">
-      <div class="ud-avatar ${isAdm ? 'admin' : 'petugas'}">${isAdm ? '👑' : '👮'}</div>
+    <div class="ud-profile-header ${meta.key}">
+      <div class="ud-avatar ${meta.key}">${meta.emoji}</div>
       <div class="ud-user-info">
         <div class="ud-user-name">${esc(user.name)}</div>
         <div class="ud-user-meta">
-          <span class="ud-role-pill ${isAdm ? 'admin' : 'petugas'}">${isAdm ? '👑 Administrator' : '👮 Petugas'}</span>
+          <span class="ud-role-pill ${meta.key}">${meta.fullBadgeText}</span>
           <span class="ud-username">@${esc(user.username)}</span>
         </div>
       </div>
@@ -4083,7 +4186,8 @@ async function handleLoginFormSubmit(e){
     const res = await loginUser(u, p);
     if(res.success){
       closeModal('loginModal');
-      toast(`✅ Selamat datang, ${res.user.name} (${res.user.role.toUpperCase()})!`);
+      const roleMeta = getRoleMeta(res.user.role);
+      toast(`✅ Selamat datang, ${res.user.name} (${roleMeta.label.toUpperCase()})!`);
     } else {
       if(err){
         err.textContent = res.message;
@@ -4114,8 +4218,8 @@ function openAuthPromptModal(targetScreen){
 
   if(msgEl){
     msgEl.innerHTML = `
-      Akses ke <strong>${screenName}</strong> memerlukan hak akses <strong>Petugas</strong> atau <strong>Administrator</strong>.<br><br>
-      Mode Pengunjung (View) hanya dapat melihat tampilan ringkasan di <strong>Dashboard</strong>.
+      Akses ke <strong>${screenName}</strong> memerlukan login akun <strong>View</strong>, <strong>Petugas</strong>, atau <strong>Administrator</strong>.<br><br>
+      Mode Pengunjung Publik (tanpa login) hanya dapat melihat tampilan ringkasan di <strong>Dashboard</strong>.
     `;
   }
   if(modal) modal.classList.add('show');
@@ -4146,16 +4250,14 @@ function renderUserList(){
   const curUser = getCurrentUser();
 
   container.innerHTML = users.map(u => {
-    const isAdmin = u.role === 'admin';
+    const meta = getRoleMeta(u.role);
     const isSelf = curUser && curUser.username.toLowerCase() === u.username.toLowerCase();
-    const roleBadge = isAdmin
-      ? `<span class="badge-role-pill admin">👑 ADMIN</span>`
-      : `<span class="badge-role-pill petugas">👮 PETUGAS</span>`;
+    const roleBadge = `<span class="badge-role-pill ${meta.key}">${meta.badgeText}</span>`;
 
     return `
       <div class="user-item-card">
-        <div class="user-avatar ${u.role}">
-          ${isAdmin ? '👑' : '👮'}
+        <div class="user-avatar ${meta.key}">
+          ${meta.emoji}
         </div>
         <div class="user-meta-info">
           <div class="user-full-name">
@@ -4166,9 +4268,9 @@ function renderUserList(){
           </div>
         </div>
         <div class="user-actions">
-          <button class="btn-user-act" onclick="openUserFormModal('edit', ${u.id})" title="Edit Akun Petugas">✏️</button>
+          <button class="btn-user-act" onclick="openUserFormModal('edit', ${u.id})" title="Edit Akun Pengguna">✏️</button>
           ${!isSelf ? `
-            <button class="btn-user-act danger" onclick="confirmDeleteUser(${u.id})" title="Hapus Petugas">🗑️</button>
+            <button class="btn-user-act danger" onclick="confirmDeleteUser(${u.id})" title="Hapus Pengguna">🗑️</button>
           ` : ''}
         </div>
       </div>
@@ -4191,7 +4293,7 @@ function openUserFormModal(mode, userId){
   const rInp = document.getElementById('ufmRole');
 
   if(mode === 'add'){
-    title.textContent = '➕ Tambah Akun Petugas Baru';
+    title.textContent = '➕ Tambah Akun Baru';
     idInp.value = '';
     nameInp.value = '';
     uInp.value = '';
@@ -4215,7 +4317,7 @@ function openUserFormModal(mode, userId){
     pInp.removeAttribute('required');
     pInp.placeholder = 'Biarkan kosong jika tidak diubah';
     pHint.textContent = '(Kosongkan jika tetap)';
-    rInp.value = target.role;
+    rInp.value = (target.role === 'view') ? 'viewer' : target.role;
   }
 
   modal.classList.add('show');
@@ -4266,7 +4368,8 @@ async function handleUserFormSubmit(e){
     saveUsers(users);
     closeModal('userFormModal');
     renderUserList();
-    toast(`✅ Akun ${role.toUpperCase()} "${name}" berhasil ditambahkan!`);
+    const roleLabel = getRoleMeta(role).label.toUpperCase();
+    toast(`✅ Akun ${roleLabel} "${name}" berhasil ditambahkan!`);
   } else {
     // Mode Edit
     const target = users.find(u => u.id === Number(idVal));
@@ -4320,8 +4423,9 @@ function confirmDeleteUser(userId){
     }
   }
 
-  confirmAction(
-    '🗑️ Hapus Petugas',
+  showConfirmModal(
+    '🗑️',
+    'Hapus Akun Pengguna',
     `Yakin ingin menghapus akun <strong>${esc(target.name)}</strong> (@${esc(target.username)})? Tindakan ini tidak dapat dibatalkan.`,
     () => {
       const updated = users.filter(u => u.id !== userId);
@@ -4340,9 +4444,12 @@ let chartInstances={};
 
 function showScreen(name){
   if(typeof closeUserDropdown === 'function') closeUserDropdown();
-  const role = getCurrentRole();
-  if(role === 'view' && name !== 'dashboard'){
+  if(isGuestRole() && name !== 'dashboard'){
     openAuthPromptModal(name);
+    return;
+  }
+  if(name === 'form' && !canEditData() && !document.getElementById('editId')?.value){
+    toast('🔒 Akun View hanya dapat melihat data & tidak dapat menambah data.');
     return;
   }
 
@@ -4354,10 +4461,10 @@ function showScreen(name){
   if(nb)nb.classList.add('active');
   currentScreen=name;
 
-  // Sembunyikan tombol tambah pelanggaran (FAB) di role view atau di menu statistik, form, dan export
+  // Sembunyikan tombol tambah pelanggaran (FAB) jika bukan Petugas/Admin atau di menu statistik, form, dan export
   const fab=document.querySelector('.fab');
   if(fab){
-    if(role === 'view' || name==='stats' || name==='form' || name==='export'){
+    if(!canEditData() || name==='stats' || name==='form' || name==='export'){
       fab.style.display='none';
     }else{
       fab.style.display='flex';
@@ -4371,8 +4478,12 @@ function showScreen(name){
 }
 
 function openNewForm(){
-  if(getCurrentRole() === 'view'){
+  if(isGuestRole()){
     openAuthPromptModal('form');
+    return;
+  }
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda hanya dapat melihat informasi lengkap tanpa mengubah atau menambah data.');
     return;
   }
   clearForm();
@@ -4726,13 +4837,20 @@ function renderRecentList(){
   const container = document.getElementById('recentList');
   if(!container) return;
   const recent = sortedByDate(violations).slice(0, recentLimit);
+  const canEdit = canEditData();
   if(recent.length === 0){
-    container.innerHTML = `<div style="text-align:center;padding:28px 12px;color:var(--text3);font-size:12.5px;font-weight:600">Belum ada catatan pelanggaran. Tekan tombol ➕ untuk menambah data baru.</div>`;
+    const emptyMsg = canEdit
+      ? 'Belum ada catatan pelanggaran. Tekan tombol ➕ untuk menambah data baru.'
+      : 'Belum ada catatan pelanggaran.';
+    container.innerHTML = `<div style="text-align:center;padding:28px 12px;color:var(--text3);font-size:12.5px;font-weight:600">${emptyMsg}</div>`;
     return;
   }
   container.innerHTML = `<div class="recent-list">` + recent.map((v) => {
     const isNonKaryawan = Boolean(v.offenderType && v.offenderType.toLowerCase().includes('non'));
     const clickAction = isNonKaryawan ? `editViolation(${v.id})` : `openSuratModal('${v.id}')`;
+    const itemTitle = isNonKaryawan
+      ? (canEdit ? 'Klik untuk edit data Non-Karyawan' : 'Klik untuk lihat rincian Non-Karyawan')
+      : 'Klik untuk lihat surat / rincian';
     const timeTxt = v.time ? ` · ⏰ ${esc(v.time)}` : '';
     const vehIcon = v.vehicle === 'MOTOR' ? '🏍️' : v.vehicle === 'TRUCK' ? '🚚' : v.vehicle === 'FORKLIFT' ? '🏗️' : v.vehicle === 'SEPEDA' ? '🚲' : '🚗';
     
@@ -4752,7 +4870,7 @@ function renderRecentList(){
     const spdClass = v.speed >= 40 ? 'spd-danger' : v.speed >= 30 ? 'spd-warn' : 'spd-info';
 
     return `
-    <div class="recent-item" onclick="${clickAction}" title="${isNonKaryawan ? 'Klik untuk edit data Non-Karyawan' : 'Klik untuk lihat surat / rincian'}">
+    <div class="recent-item" onclick="${clickAction}" title="${itemTitle}">
       <div class="ri-top">
         <div class="ri-name-group">
           <span class="ri-veh-icon">${vehIcon}</span>
@@ -4876,8 +4994,12 @@ function renderList(){
   }
 
   const container=document.getElementById('violationList');
+  const canEdit = canEditData();
   if(list.length===0){
-    container.innerHTML=`<div class="empty-state"><div class="ei">🔍</div><p>${q||hasFilter?'Tidak ada data sesuai pencarian/filter':'Belum ada data pelanggaran. Tekan ➕ untuk menambah.'}</p></div>`;
+    const emptyText = (q||hasFilter)
+      ? 'Tidak ada data sesuai pencarian/filter'
+      : (canEdit ? 'Belum ada data pelanggaran. Tekan ➕ untuk menambah.' : 'Belum ada data pelanggaran tercatat.');
+    container.innerHTML=`<div class="empty-state"><div class="ei">🔍</div><p>${emptyText}</p></div>`;
     return;
   }
 
@@ -4968,21 +5090,29 @@ function renderList(){
             ${isDone ? `
               <span class="status-badge status-selesai" style="cursor:default" title="Status Selesai - Terkunci (View Only)">🟢 Selesai 🔒</span>
               <span class="status-date-badge">✅ Ditindak: ${fmtDate(v.statusDate || v.date)}</span>
-            ` : `
+            ` : (canEdit ? `
               <span class="status-badge ${sCls}" onclick="confirmStatusChange(${v.id})" style="cursor:pointer" title="Klik untuk ubah status">
                 ${v.status==='Baru'?'🔵 Status Baru':'🟠 Proses Tindakan'}
               </span>
-            `}
+            ` : `
+              <span class="status-badge ${sCls}" style="cursor:default" title="Mode View (Hanya Lihat)">
+                ${v.status==='Baru'?'🔵 Status Baru':'🟠 Proses Tindakan'}
+              </span>
+            `)}
           ` : `
             ${isDone ? `
               <span class="status-badge" style="background:#ECFDF5;color:#065F46;border:1px solid #A7F3D0;cursor:default" title="Sudah Ditindak - Terkunci (View Only)">
                 ✅ Sudah Ditindak 🔒
               </span>
-            ` : `
+            ` : (canEdit ? `
               <span class="status-badge" style="background:#FFF1F2;color:#9F1239;border:1px solid #FECDD3;cursor:pointer" onclick="toggleActionTaken(${v.id})" title="Klik untuk ubah status tindakan">
                 🔴 Belum Ditindak
               </span>
-            `}
+            ` : `
+              <span class="status-badge" style="background:#FFF1F2;color:#9F1239;border:1px solid #FECDD3;cursor:default" title="Mode View (Hanya Lihat)">
+                🔴 Belum Ditindak
+              </span>
+            `)}
           `}
         </div>
 
@@ -4992,10 +5122,16 @@ function renderList(){
       </div>
 
       <div class="v-card-footer">
-        <button class="v-action edit" onclick="editViolation(${v.id})" title="Edit data pelanggar">
-          ${isDone ? '👁️ Lihat Data' : '✏️ Edit Data'}
+        <button class="v-action edit" onclick="editViolation(${v.id})" title="${(!canEdit || isDone) ? 'Lihat rincian data pelanggar' : 'Edit data pelanggar'}">
+          ${(!canEdit || isDone) ? '👁️ Lihat Data' : '✏️ Edit Data'}
         </button>
-        ${!isNonKaryawan ? `
+        ${!canEdit ? `
+          ${!isNonKaryawan ? `
+            <button class="v-action surat" onclick="showSurat(${v.id})" title="Lihat surat peringatan">
+              📄 Lihat Surat
+            </button>
+          ` : ''}
+        ` : (!isNonKaryawan ? `
           ${isDone ? `
             <button class="v-action status-act" style="color:var(--green);cursor:not-allowed" onclick="toast('🔒 Status Selesai terkunci (View Only)')">
               🔒 Selesai
@@ -5018,7 +5154,7 @@ function renderList(){
               🔴 Belum Ditindak
             </button>
           `}
-        `}
+        `)}
       </div>
     </div>`;
   }).join('');
@@ -5427,28 +5563,44 @@ function setFormReadOnly(readOnly, isSelesaiMessage){
 
   const photoDropzone = document.getElementById('photoDropzone');
   const photoWrap = document.getElementById('photoPreviewWrap');
-  if(photoDropzone) { photoDropzone.style.pointerEvents = readOnly ? 'none' : 'auto'; photoDropzone.style.opacity = readOnly ? '0.5' : '1'; }
+  if(photoDropzone) {
+    photoDropzone.style.pointerEvents = readOnly ? 'none' : 'auto';
+    photoDropzone.style.opacity = readOnly ? '0.5' : '1';
+    if(readOnly && !currentPhotoData) photoDropzone.style.display = 'none';
+    else if(!readOnly && !currentPhotoData) photoDropzone.style.display = 'flex';
+  }
   if(photoWrap) {
-    const rmBtn = photoWrap.querySelector('.btn-remove-photo');
-    if(rmBtn) rmBtn.style.display = readOnly ? 'none' : 'block';
+    photoWrap.querySelectorAll('.btn-photo-change, .btn-photo-del, .btn-remove-photo').forEach(btn => {
+      btn.style.display = readOnly ? 'none' : 'inline-flex';
+    });
   }
 
-  const saveBtn = document.querySelector('#violationForm button[type="submit"], .btn-submit-form');
+  const saveBtn = document.getElementById('formSaveBtn') || document.querySelector('#violationForm button[type="submit"], .btn-submit-form');
   if(saveBtn) {
-    saveBtn.style.display = readOnly ? 'none' : 'block';
+    saveBtn.style.display = readOnly ? 'none' : 'flex';
+  }
+  const cancelBtn = document.getElementById('formCancelBtn');
+  if(cancelBtn) {
+    cancelBtn.innerHTML = readOnly ? '<span>⬅</span> <span>Kembali</span>' : '<span>✖</span> <span>Batal & Kembali</span>';
   }
 
   let lockNotice = document.getElementById('formLockNotice');
   const formCard = document.getElementById('formTitle')?.parentNode;
   if(readOnly) {
+    const isViewer = isViewerRole();
     if(!lockNotice && formCard) {
       lockNotice = document.createElement('div');
       lockNotice.id = 'formLockNotice';
-      lockNotice.style.cssText = 'background:#FFF3E0;color:#E65100;border:1.5px solid #FFE0B2;padding:10px 14px;border-radius:10px;font-size:12.5px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px';
       formCard.insertBefore(lockNotice, formCard.firstChild);
     }
     if(lockNotice){
-      lockNotice.innerHTML = `🔒 ${isSelesaiMessage || 'Status Selesai - Data dikunci (View Only) dan tidak dapat diubah.'}`;
+      if(isViewer){
+        lockNotice.style.cssText = 'background:#F0F9FF;color:#0369A1;border:1.5px solid #BAE6FD;padding:10px 14px;border-radius:10px;font-size:12.5px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px';
+        lockNotice.innerHTML = `👁️ ${isSelesaiMessage || 'Mode User View — Anda hanya dapat melihat informasi lengkap tanpa mengubah data.'}`;
+      } else {
+        lockNotice.style.cssText = 'background:#FFF3E0;color:#E65100;border:1.5px solid #FFE0B2;padding:10px 14px;border-radius:10px;font-size:12.5px;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:8px';
+        lockNotice.innerHTML = `🔒 ${isSelesaiMessage || 'Status Selesai - Data dikunci (View Only) dan tidak dapat diubah.'}`;
+      }
       lockNotice.style.display = 'flex';
     }
   } else {
@@ -5457,6 +5609,10 @@ function setFormReadOnly(readOnly, isSelesaiMessage){
 }
 
 function toggleActionTaken(id){
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda hanya dapat melihat data & tidak dapat mengubah status.');
+    return;
+  }
   const v = violations.find(x => x.id === id);
   if(!v) return;
   const isNonKaryawan = Boolean(v.offenderType && v.offenderType.toLowerCase().includes('non'));
@@ -5508,6 +5664,10 @@ function clearForm(){
 }
 
 function editViolation(id){
+  if(isGuestRole()){
+    openAuthPromptModal('data');
+    return;
+  }
   const v=violations.find(x=>x.id===id);if(!v)return;
   document.getElementById('editId').value=id;
   document.getElementById('f-date').value=v.date || todayISO();
@@ -5539,8 +5699,12 @@ function editViolation(id){
 
   const isNonKaryawan = Boolean(offType && offType.toLowerCase().includes('non'));
   const isDone = isNonKaryawan ? (actTaken === 'Sudah' || v.status === 'Selesai') : (v.status === 'Selesai');
+  const isReadOnlyUser = !canEditData();
 
-  if(isDone) {
+  if(isReadOnlyUser) {
+    document.getElementById('formTitle').textContent = '👁️ Detail Data Pelanggaran (Mode View)';
+    setFormReadOnly(true, 'Mode User View — Anda hanya dapat melihat informasi lengkap tanpa dapat mengubah data.');
+  } else if(isDone) {
     document.getElementById('formTitle').textContent = '👁️ Lihat Data Pelanggaran (Status Selesai - View Only)';
     setFormReadOnly(true, 'Status Selesai / Sudah Ditindak — Data dikunci & hanya dapat dilihat (View Only).');
   } else {
@@ -5558,8 +5722,12 @@ function editViolation(id){
 
 function saveViolation(e){
   if(e && e.preventDefault) e.preventDefault();
-  if(getCurrentRole() === 'view'){
+  if(isGuestRole()){
     openAuthPromptModal('form');
+    return;
+  }
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda hanya dapat melihat data & tidak dapat menyimpan perubahan.');
     return;
   }
   const eid=document.getElementById('editId').value;
@@ -5637,6 +5805,10 @@ function saveViolation(e){
    STATUS CYCLE & CONFIRMATION
    ============================================================ */
 function confirmStatusChange(id){
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda hanya dapat melihat data & tidak dapat mengubah status.');
+    return;
+  }
   const v=violations.find(x=>x.id===id);if(!v)return;
   const isNonKaryawan = Boolean(v.offenderType && v.offenderType.toLowerCase().includes('non'));
   const isDone = isNonKaryawan ? (v.actionTaken === 'Sudah' || v.status === 'Selesai') : (v.status === 'Selesai');
@@ -5694,6 +5866,10 @@ function cycleStatus(id){
    DELETE
    ============================================================ */
 function confirmDelete(id){
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda tidak memiliki izin menghapus data.');
+    return;
+  }
   const v=violations.find(x=>x.id===id);
   showConfirmModal('🗑️','Hapus Data',`Hapus pelanggaran "${v?v.name:''}"?`,()=>{
     if(isFirebaseReady && db){
@@ -5712,6 +5888,10 @@ function confirmDelete(id){
 }
 
 function confirmClearAll(){
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda tidak memiliki izin menghapus seluruh data.');
+    return;
+  }
   showConfirmModal('⚠️','Hapus Semua Data!','Seluruh data akan dihapus permanen. Tidak bisa dibatalkan!',()=>{
     if(isFirebaseReady && db){
       toast('⏳ Menghapus seluruh data dari Cloud...');
@@ -5811,13 +5991,13 @@ function showSurat(id){
       <p style="font-size:10px;color:#999;text-align:right;margin-top:10px">Diterbitkan: ${now}</p>
     </div>`;
 
-  const isView = getCurrentRole() === 'view';
+  const isGuest = isGuestRole();
   const actionWrap = document.getElementById('suratActionButtons');
   if(actionWrap){
-    if(isView){
+    if(isGuest){
       actionWrap.innerHTML = `
         <button style="background:#F3F4F6;color:#555;flex:1" onclick="closeModal('suratModal')">✖ Tutup (Mode Baca)</button>
-        <button class="btn-primary" style="flex:1.2;font-size:12px" onclick="closeModal('suratModal');openLoginModal();">🔐 Login Petugas untuk Cetak</button>
+        <button class="btn-primary" style="flex:1.2;font-size:12px" onclick="closeModal('suratModal');openLoginModal();">🔐 Login Akun untuk Cetak</button>
       `;
     } else {
       actionWrap.innerHTML = `
@@ -6869,6 +7049,10 @@ function backupData(){
 }
 
 function triggerRestore(){
+  if(!canEditData()){
+    toast('🔒 Mode View: Fitur Restore data hanya untuk Petugas & Admin.');
+    return;
+  }
   showConfirmModal('📂','Restore Data','Data saat ini akan DIGANTI dengan data dari file backup. Lanjutkan?',()=>{
     document.getElementById('restoreInput').click();
   });
@@ -6877,6 +7061,11 @@ function triggerRestore(){
 }
 
 function restoreData(event){
+  if(!canEditData()){
+    toast('🔒 Mode View: Anda tidak memiliki izin melakukan restore data.');
+    event.target.value='';
+    return;
+  }
   const file=event.target.files[0];if(!file)return;
   const reader=new FileReader();
   reader.onload=e=>{
@@ -6960,10 +7149,20 @@ loadData();
 initFirebaseConnection();
 getUsers();
 migrateAndHashPasswords(); // Hash password plaintext menjadi SHA-256 (berjalan sekali di background)
-// Auto test mode query parameter
-const urlParams = new URLSearchParams(window.location.search);
-if(urlParams.get('test_role') === 'petugas'){
-  saveSession({ id: 2, username: 'petugas', name: 'Petugas Patroli', role: 'petugas' });
+// Auto test mode query parameter (hanya aktif di localhost untuk pengujian)
+const isLocalTestHost = (location.hostname === 'localhost' || location.hostname === '127.0.0.1');
+if(isLocalTestHost){
+  const urlParams = new URLSearchParams(window.location.search);
+  const testRoleParam = urlParams.get('test_role');
+  if(testRoleParam === 'petugas'){
+    saveSession({ id: 2, username: 'petugas', name: 'Petugas Patroli', role: 'petugas' });
+  } else if(testRoleParam === 'viewer' || testRoleParam === 'view'){
+    saveSession({ id: 3, username: 'view', name: 'User View', role: 'viewer' });
+  } else if(testRoleParam === 'admin'){
+    saveSession({ id: 1, username: 'admin', name: 'Administrator K3', role: 'admin' });
+  } else if(testRoleParam === 'guest'){
+    saveSession(null);
+  }
 }
 updateAuthUI();
 if(location.hash && ['#stats', '#data', '#export'].includes(location.hash)){
